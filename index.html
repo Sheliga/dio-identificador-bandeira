@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Identificador de Bandeira de Cartão</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <section class="card app-card">
+      <p class="eyebrow">Desafio DIO</p>
+      <h1>Identificador de Bandeira de Cartão</h1>
+      <p class="description">
+        Digite o número do cartão para identificar a bandeira com base nos prefixos e no tamanho do cartão.
+      </p>
+
+      <form id="card-form" novalidate>
+        <label for="card-number">Número do cartão</label>
+        <input
+          id="card-number"
+          name="cardNumber"
+          type="text"
+          inputmode="numeric"
+          autocomplete="cc-number"
+          maxlength="23"
+          placeholder="0000 0000 0000 0000"
+          aria-describedby="help-text"
+        />
+        <small id="help-text">Aceita espaços e hífens. Ex.: 4111 1111 1111 1111</small>
+
+        <div class="actions">
+          <button type="submit">Identificar</button>
+          <button type="button" id="clear-btn" class="secondary">Limpar</button>
+        </div>
+      </form>
+
+      <section id="result" class="result hidden" aria-live="polite"></section>
+    </section>
+
+    <section class="card info-card">
+      <h2>Bandeiras suportadas</h2>
+      <ul>
+        <li>Visa</li>
+        <li>MasterCard</li>
+        <li>American Express</li>
+        <li>Elo</li>
+        <li>Hipercard</li>
+        <li>Diners Club</li>
+        <li>Discover</li>
+        <li>JCB</li>
+        <li>Aura</li>
+      </ul>
+
+      <h2>Regras implementadas</h2>
+      <ul>
+        <li>Normalização da entrada</li>
+        <li>Identificação por regex</li>
+        <li>Validação por algoritmo de Luhn</li>
+        <li>Mensagens de erro amigáveis</li>
+      </ul>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
